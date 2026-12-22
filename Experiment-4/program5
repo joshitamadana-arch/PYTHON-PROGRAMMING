@@ -1,0 +1,18 @@
+def calculate(a, b):
+    add = a + b
+    sub = a - b
+    mul = a * b
+    div = a / b
+    return add, sub, mul, div  
+
+x = int(input("enter the number: "))
+y = int(input("enter the number: "))
+
+s, d, m, q = calculate(x, y)
+print("sum:", s)
+print("difference:", d)
+print("quotient:", q)
+print("product:", m)
+
+result = calculate(x, y)
+print("returned as tuple:", result)
