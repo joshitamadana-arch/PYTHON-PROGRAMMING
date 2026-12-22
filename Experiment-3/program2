@@ -1,0 +1,13 @@
+def print_pascal(n):
+    for i in range(n):
+        # Print leading spaces for pyramid alignment
+        print(" " * (n - i), end="")
+        
+        coefficient = 1
+        for j in range(i + 1):
+            print(coefficient, end=" ")
+            # Compute next value in the row
+            coefficient = coefficient * (i - j) // (j + 1)
+        print()
+
+print_pascal(5)
